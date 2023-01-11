@@ -2,12 +2,26 @@
 
 Our artifacts are published into [Nexus Sonatype OSS repository](https://search.maven.org/artifact/com.truelayer/truelayer-signing). Releases are managed via Github Workflow included in this repository.
 
-When PRs are merged to `main` a new version will be automatically published to the main Sonatype repository and streamed to Maven Central.
-
+To release a new version you need to merge your PR into `main`. A new version will be automatically published to the main Sonatype repository and streamed to Maven Central.
 
 
 ### C#
 
 Our artifacts are published into [official NuGet repository](https://www.nuget.org/packages/TrueLayer.Signing). Releases are managed via Github Workflow included in this repository.
 
-When PRs are merged to `main` a new version will be automatically published to the NuGet.
+To release a new version you need to merge your PR into `main`. A new version will be automatically published to NuGet.
+
+
+### Go
+
+Our artifacts are published into [Go packages](https://pkg.go.dev/github.com/Truelayer/truelayer-signing/go). Releases are managed via Github Workflow included in this repository.
+
+To release a new version you need to merge your PR into `main` and then create a tag on that commit with the format `go/v*`. A new version will be automatically published to Go packages.
+
+
+### PHP
+
+Our artifacts are published into [Packagist](https://packagist.org/packages/truelayer/signing). Releases are managed via Github Workflow included in this repository.
+
+
+To release a new version you need to merge your PR into `main` and then create a tag on that commit with the format `php/v*`. A new version will be automatically published to Go packages.
