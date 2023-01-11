@@ -14,7 +14,7 @@ To release a new version you need to merge your PR into `main`. A new version wi
 
 ### C#
 
-Our artifacts are published into [official NuGet repository](https://www.nuget.org/packages/TrueLayer.Signing). Releases are managed via Github Workflow included in this repository.
+Our artifacts are published into [NuGet repository](https://www.nuget.org/packages/TrueLayer.Signing). Releases are managed via Github Workflow included in this repository.
 
 To release a new version you need to merge your PR into `main`. A new version will be automatically published to NuGet.
 
