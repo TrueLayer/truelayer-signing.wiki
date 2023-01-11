@@ -1,3 +1,10 @@
+# Versioning
+
+We adhere to [Semantic Versioning](https://semver.org/) conventions while versioning our library.
+
+
+# Publishing
+
 ### Java
 
 Our artifacts are published into [Nexus Sonatype OSS repository](https://search.maven.org/artifact/com.truelayer/truelayer-signing). Releases are managed via Github Workflow included in this repository.
@@ -16,7 +23,7 @@ To release a new version you need to merge your PR into `main`. A new version wi
 
 Our artifacts are published into [Go packages](https://pkg.go.dev/github.com/Truelayer/truelayer-signing/go). Releases are managed via Github Workflow included in this repository.
 
-To release a new version you need to merge your PR into `main` and then create a tag on that commit with the format `go/v*`. A new version will be automatically published to Go packages.
+To release a new version you need to merge your PR into `main` and then create a tag on that commit with the format `go/v<version>` following [semantic versioning](https://semver.org/) conventions. A new version will be automatically published to Go packages.
 
 
 ### PHP
@@ -24,4 +31,4 @@ To release a new version you need to merge your PR into `main` and then create a
 Our artifacts are published into [Packagist](https://packagist.org/packages/truelayer/signing). Releases are managed via Github Workflow included in this repository.
 
 
-To release a new version you need to merge your PR into `main` and then create a tag on that commit with the format `php/v*`. A new version will be automatically published to Go packages.
+To release a new version you need to merge your PR into `main` and then create a tag on that commit with the format `php/v<version>` following [semantic versioning](https://semver.org/) conventions. A new version will be automatically published to Packagist.
