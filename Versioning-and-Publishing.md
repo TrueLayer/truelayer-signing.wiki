@@ -20,6 +20,11 @@ Our artifacts are published into [Nexus Sonatype OSS repository](https://search.
 
 To release a new version you need to [update the version in `gradle.properties`](https://github.com/TrueLayer/truelayer-signing/blob/15c30b2c21f0ea469921a70b4a50b1ba6642184c/java/gradle.properties#L3) and then merge your PR into `main`. A new version will be automatically published to the main Sonatype repository and streamed to Maven Central.
 
+### NodeJS
+Our artifacts are published into [npm registry](https://www.npmjs.com/package/truelayer-signing). Releases are managed via Github Workflow included in this repository.
+
+To release a new version you need to merge your PR into `main` and then create a tag on that commit with the format `nodejs/v<version>` following [semantic versioning](https://semver.org/) conventions. A new version will be automatically published to npm.
+
 ### PHP
 Our artifacts are published into [Packagist](https://packagist.org/packages/truelayer/signing). Releases are managed via Github Workflow included in this repository.
 
