@@ -33,5 +33,5 @@ To release a new version you need to [update the version in `pyproject.toml`](ht
 ### Rust
 Our artifacts are published into [crates.io repository](https://crates.io/crates/truelayer-signing).
 
-To release a new version you need to [update the version in `Cargo.toml`](https://github.com/TrueLayer/truelayer-signing/blob/15c30b2c21f0ea469921a70b4a50b1ba6642184c/rust/Cargo.toml#L3) merge your PR into `main` and then [follow this guide](https://app.getguru.com/card/ceEbeqAi/Opensourcing-Rust-crates).
+To release a new version you need to [update the version in `Cargo.toml`](https://github.com/TrueLayer/truelayer-signing/blob/15c30b2c21f0ea469921a70b4a50b1ba6642184c/rust/Cargo.toml#L3) merge your PR into `main` and then [follow this guide](https://www.notion.so/truelayer/Open-sourcing-Rust-crates-6ad52853771e4bef9954703eadf16ee0?pvs=4#ee4e5e724b284377bc159a210c881bfb).
 
